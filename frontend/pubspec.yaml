@@ -1,0 +1,30 @@
+name: login_app
+description: A mini login project (username/password + Google Sign-In) talking to a Django + PostgreSQL backend.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # For calling the Django REST API
+  http: ^1.2.1
+
+  # For "Login with Google"
+  google_sign_in: ^6.2.1
+
+  # For persisting the auth token / username locally after login
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
